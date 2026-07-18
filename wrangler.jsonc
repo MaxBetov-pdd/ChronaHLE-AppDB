@@ -1,0 +1,25 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "chronahle-appdb",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-07-18",
+  "assets": {
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*"]
+  },
+  "routes": [
+    { "pattern": "appdb.chronahle.xyz", "custom_domain": true }
+  ],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "chronahle-appdb",
+      "database_id": "459bbdb7-5cd2-485b-ba26-3b79ded21b97"
+    }
+  ],
+  "vars": {
+    "SITE_URL": "https://appdb.chronahle.xyz",
+    "ADMIN_GITHUB_ID": "202429860",
+    "ADMIN_GITHUB_LOGIN": "MaxBetov-pdd"
+  }
+}
